@@ -1,0 +1,15 @@
+
+
+TARGET=fits2raw
+
+NEED_BLAS=no
+NEED_FFTW=no
+NEED_SOFA=no
+NEED_LEVMAR=no
+NEED_FITS=yes
+NEED_BOOST=no
+NEED_GSL=no
+NEED_XPA=no
+
+include $(MXMAKEFILE)
+
